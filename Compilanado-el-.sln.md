@@ -1,4 +1,4 @@
-## Construyendo SysBot.Pokemon
+## Compilanado SysBot.Pokemon
 Puede compilar esta solución con Visual Studio 2022. Use `Git > Clone Repository...` para hacer una copia de este repositorio.
 
 ### Antes de compilar

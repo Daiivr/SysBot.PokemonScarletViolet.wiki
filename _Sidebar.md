@@ -5,4 +5,4 @@
 2. [Funciones y configuración general de Trade Bot](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Funciones-y-configuraci%C3%B3n-general-de-Trade-Bot)
     * [Intercambios sorpresa](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Intercambio-Sorpresa)
     * [Intercambio por conexion](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Intercambio-por-conexion)
-    * [Comprobación de semillas](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Comprobaci%C3%B3n-de-semillas)
+    * [Comprobación de semillas (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Comprobaci%C3%B3n-de-semillas)

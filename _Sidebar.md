@@ -4,3 +4,4 @@
     * [Compilando el .sln](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Compilando-el-.sln)
 2. [Funciones y configuración general de Trade Bot](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Funciones-y-configuraci%C3%B3n-general-de-Trade-Bot)
     * [Intercambios sorpresa](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Intercambio-Sorpresa)
+    * [Intercambio por conexion](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Intercambio-por-conexion)

@@ -8,3 +8,4 @@
     * [Comprobación de semillas (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Comprobaci%C3%B3n-de-semillas)
     * [Clon](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Clon)
     * [Dump](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Dump)
+    * [Distribución](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Distribuci%C3%B3n)

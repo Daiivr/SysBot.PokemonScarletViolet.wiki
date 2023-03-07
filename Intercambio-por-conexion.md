@@ -1,0 +1,16 @@
+## Bot de intercambio por conexion
+* El bot intercambiará desde su primera caja y su primera ranura. Asegúrese de que ese sea el cuadro que se abre cuando ve los datos de su cuadro.
+* Se inyectarán nuevos Pokémon en esta ranura, así que asegúrate de no almacenar nada aquí que no te importe perder.
+## Operación a través de Discord/Twitch
+* Si el campo `DistributeWhileIdle` está configurado en `False` (solo marcado al presionar Inicio), no se entregará ningún Pokémon de la carpeta de distribución en los códigos de enlace especificados. En este punto, la única forma de activar una operación a través del bot sería a través de la integración de Discord/Twitch/YouTube.
+* Para comerciar, use el comando `trade` con el prefijo de su bot junto con un archivo pk8 adjunto o un conjunto Showdown (el conjunto se genera usando la [modificación de legalidad automática](https://github-com.translate.goog/architdate/PKHeX-Plugins?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=nui) ). El bot lo agregará a la cola y le dará un código aleatorio para intercambiar.
+* Comience a buscar en ese código y una vez que se encuentre un entrenador, el bot intercambiará el Pokémon solicitado con el entrenador.
+## Mod de legalidad automática (ALM)
+Para obtener más información sobre cómo generar conjuntos compatibles con ALM para usar con el bot Link Trade, consulte las siguientes páginas en PKHeX-Plugins Wiki:
+
+* [Primeros pasos con la modificación de legalidad automática](https://github-com.translate.goog/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=nui) para obtener información básica sobre la creación de un conjunto.
+    * SysBot.NET actualmente es compatible con `Ball:`, `Shiny:` y `Language:` libremente.
+    * Para las entradas personalizadas de datos del entrenador, `Operation > Legality > AllowTrainerDataOverride` debe alternarse. Esto permite el uso de `OT:`, `TID:`, `SID:` y `OTGender:`.
+    * LA permite el uso de `Alpha: Yes`.
+    * Los comandos del Batch editor  se pueden usar si están habilitados en `Operation > Legality > AllowBatchCommands`. No cubriremos el Batch editor  con más detalle y le recomendamos que lea la [Guía del Batch editor](https://translate.google.com/website?sl=auto&tl=es&hl=en&u=https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) para aprender a usarlo.
+* [Uso de datos de entrenador personalizados](https://github-com.translate.goog/architdate/PKHeX-Plugins/wiki/Trainer-Data?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=nui) para establecer datos de entrenador personalizados predeterminados para usted mismo, juego por juego. La configuración es la misma excepto que la carpeta `trainers` debe estar vinculada a `GeneratePathTrainerInfo` en SysBot.NET. Consulte la página [Configuración de legalidad](https://github-com.translate.goog/kwsch/SysBot.NET/wiki/Legality?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=nui#custom-trainer-data) para obtener más información.

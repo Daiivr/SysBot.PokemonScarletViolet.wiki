@@ -6,10 +6,10 @@ Este Wiki contiene información específica para ejecutar bots Pokémon a travé
 
 Los juegos compatibles actuales son:
    
- • Sword and Shield
- • Brilliant Diamond and Shining Pearl
- • Legends: Arceus
- • Scarlet and Violet
+*    Sword and Shield
+*    Brilliant Diamond and Shining Pearl
+*    Legends: Arceus
+*    Scarlet and Violet
 
 Si el juego no está en la lista, no es compatible. Es posible que esté buscando una modificacion de nuestro programa que si es compatible con otros juegos o funciones que no figuran en esta wiki.
 

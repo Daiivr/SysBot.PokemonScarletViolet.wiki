@@ -14,3 +14,4 @@
     * [Huevo (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Buscador-de-huevos)
     * [Fósil (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-fósil)
     * [Incursión (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-de-incursión)
+    * [Encuentro (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-de-encuentro)

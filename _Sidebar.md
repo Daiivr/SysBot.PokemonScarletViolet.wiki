@@ -16,3 +16,4 @@
     * [Incursión (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-de-incursión)
     * [Encuentro (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-de-encuentro)
       * [Línea](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Linea)
+      * [Reiniciar](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Reiniciar)

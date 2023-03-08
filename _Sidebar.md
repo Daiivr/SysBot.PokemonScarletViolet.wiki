@@ -13,3 +13,4 @@
 3. [Otros resúmenes de bots](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Otros-resúmenes-de-bots)
     * [Huevo (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Buscador-de-huevos)
     * [Fósil (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-fósil)
+    * [Incursión (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-de-incursión)

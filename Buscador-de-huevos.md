@@ -1,4 +1,4 @@
-Este bot solo funciona en Sword/Shield.
+**Este bot solo funciona en Sword/Shield.**
 ## Configuración
 Esto se encuentra en la sección EGGSWSH del Hub.
 

@@ -9,3 +9,4 @@
     * [Clon](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Clon)
     * [Dump](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Dump)
     * [Distribución](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Distribuci%C3%B3n)
+    * [Supervisión del abuso de tradeo](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Supervisi%C3%B3n-del-abuso-de-tradeo)

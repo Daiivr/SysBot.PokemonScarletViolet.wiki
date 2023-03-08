@@ -8,3 +8,12 @@ Cualquier encuentro en el que un NPC te dé un Pokémon o te intercambie un Pok�
 ### Regigas
 Modo reset pero solo para Regigigas.
 ### Eternato
+Esto tiene una configuración muy específica para una mejor eficiencia.
+1. Lleva solo uno o dos Pokémon.
+2. Comienza la lucha contra Eternatus, luego desmaya a los dos perros legendarios y luego cambia de Pokémon.
+3. No derrotes a Eternatus. En su lugar, deja que elimine a todos tus Pokémon y te envíe al Centro Pokémon.
+4. Viaja desde el Centro Pokémon hasta la parte superior de la torre nuevamente y coloca a tu personaje como en el ejemplo a continuación. Ten cuidado de no tocar las escaleras o comenzará la batalla.
+5. Guarde su juego una vez que esté parado justo en frente de las escaleras.                                                                             
+![](https://user-images.githubusercontent.com/30205550/134954908-d6215537-b328-4737-b91f-7782fe253636.png)
+### Motostokegimnasio
+Para los tres encuentros con guión en el desafío Motostoke Gym. Presiona ARRIBA, luego verifica el encuentro. Guarda debajo del Pokémon.

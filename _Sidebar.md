@@ -18,3 +18,4 @@
       * [Línea](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Linea)
       * [Reiniciar](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Reiniciar)
       * [Perro legendario](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Perros-legendarios-y-Calyrex)
+    * [Remote Control](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Control-remoto)

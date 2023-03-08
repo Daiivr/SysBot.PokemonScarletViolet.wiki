@@ -12,3 +12,4 @@
     * [Supervisión del abuso de tradeo](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Supervisi%C3%B3n-del-abuso-de-tradeo)
 3. [Otros resúmenes de bots](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Otros-resúmenes-de-bots)
     * [Huevo (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Buscador-de-huevos)
+    * [Fósil (SWSH)](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Bot-fósil)

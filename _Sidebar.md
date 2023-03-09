@@ -22,3 +22,4 @@
 4. [Configuración general](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Configuración-general)
     * [Configuración de legalidad](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Legalidad)
     * [Configuración de la cola](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Configuración-de-la-cola)
+    * [Condiciones de parada](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Condiciones-de-parada)

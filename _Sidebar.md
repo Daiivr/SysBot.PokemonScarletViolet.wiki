@@ -20,3 +20,4 @@
       * [Perro legendario](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Perros-legendarios-y-Calyrex)
     * [Remote Control](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Control-remoto)
 4. [Configuración general](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Configuración-general)
+    * [Configuración de legalidad](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Legalidad)

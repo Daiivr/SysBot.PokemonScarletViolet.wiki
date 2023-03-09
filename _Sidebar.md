@@ -25,3 +25,4 @@
     * [Condiciones de parada](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Condiciones-de-parada)
     * [Tiempos](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Ajustes-de-tiempo-extra)
     * [Actualizar PKHeX Core y ALM](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Actualizar-PKHeX-Core-y-ALM)
+5. Integraciones

@@ -26,3 +26,4 @@
     * [Tiempos](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Ajustes-de-tiempo-extra)
     * [Actualizar PKHeX Core y ALM](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Actualizar-PKHeX-Core-y-ALM)
 5. Integraciones
+    * [Integración de discord](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integración-de-discord)

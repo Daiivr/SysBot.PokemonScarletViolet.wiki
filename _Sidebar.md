@@ -30,3 +30,4 @@
     * [Integración de twitch](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integraci%C3%B3n-de-twitch)
     * [Comandos de Discord y Twitch](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Comandos-de-Discord-y-Twitch)
     * [Integración de YouTube](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integraci%C3%B3n-de-YouTube)
+    * [Usuarios favorecidos](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Usuarios-favorecidos)

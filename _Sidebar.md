@@ -28,3 +28,4 @@
 5. Integraciones
     * [Integración de discord](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integración-de-discord)
     * [Integración de twitch](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integraci%C3%B3n-de-twitch)
+    * [Comandos de Discord y Twitch](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Comandos-de-Discord-y-Twitch)

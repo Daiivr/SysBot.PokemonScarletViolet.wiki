@@ -23,3 +23,9 @@ Cuando inicie sus bots a través de la GUI, se iniciará el bot de YouTube.
 * `UserBlacklist`: Lista de nombres de usuario que no pueden comerciar con el bot separados por comas.
 ## Comandos
 ### Comandos Sudo
+Los siguientes comandos asumen que el prefijo es `$`
+
+* `$pr`: Recarga el grupo de distribución después de cambiar Pokémon en la carpeta de distribución. Solo usuarios de Sudo.
+* `$pc`: Devuelve el número de Pokémon en el grupo de distribución.
+
+Le recomendamos que cierre el programa (antes de ejecutar el bot por primera vez) después de ingresar su configuración para que se guarde. No elimine el proceso si se ejecuta bajo un depurador como Visual Studio.

@@ -27,3 +27,4 @@
     * [Actualizar PKHeX Core y ALM](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Actualizar-PKHeX-Core-y-ALM)
 5. Integraciones
     * [Integración de discord](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integración-de-discord)
+    * [Integración de twitch](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Integraci%C3%B3n-de-twitch)

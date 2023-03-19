@@ -6,6 +6,11 @@ Tenga en cuenta que no siempre necesita actualizar ambos al mismo tiempo, y pued
 
 Si está tratando de hacer que un nuevo Pokémon sea legal, es probable que pueda salirse con la suya con solo actualizar. `PKHeX.Core.dll`. Si está tratando de corregir un error en la generación, es posible que necesite `PKHeX.Core.AutoMod.dll`.
 ## Actualización a PKHeX inestable o Mod de legalidad automática
+Deberá compilar SysBot.NET. No hay forma de evitarlo. Consulte la página [Construyendo el .sln](https://github.com/Daiivr/SysBot.PokemonScarletViolet/wiki/Compilando-el-.sln) para saber cómo empezar.
+### Actualización de PKHeX.Core solamente
+* Si SysBot.NET se compila sin actualizar NuGet, simplemente puede compilar SysBot.NET, luego descargar [PKHeX Development Build](https://translate.google.com/website?sl=auto&tl=es&hl=es&client=webapp&u=https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) y mover todos los archivos DLL necesarios (`PKHeX.Core.dll`, potencialmente `PKHeX.Drawing.PokeSprite.dll` y `PKHeX.Drawing.dll`) al directorio en ejecución.
+* Si SysBot.NET no se basa en el PKHeX estable más reciente, deberá crear el PKHeX de desarrollo y mover el dll central a NuGet. Esto está cubierto en [Bleeding Edge PKHeX-Plugins](https://github-com.translate.goog/architdate/PKHeX-Plugins?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=wapp#building) . Después de haber actualizado manualmente los archivos NuGet, puede compilar SysBot.NET.
+### Actualización de complementos PKHeX y PKHeX.Core
 1. Siga las instrucciones para construir [Bleeding Edge PKHeX-Plugins](https://github-com.translate.goog/architdate/PKHeX-Plugins?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=nui#building) . Esto también debería hacer que actualice PKHeX y la carpeta Nuget.
 2. Si actualizó su carpeta Nuget para PKHeX correctamente, la creación de SysBot.NET debería extraer automáticamente la última versión de PKHeX Core.
    * Si `PKHeX.Drawing.PokeSprite.dll` y `PKHeX.Drawing.dll` se han actualizado desde la última versión estable, es posible que deba agregarlos a `SysBot.Pokemon\deps`.
